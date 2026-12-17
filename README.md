@@ -20,6 +20,19 @@
 
 <br/>
 
+<h2 align="center">Featured project · App Weft</h2>
+<p align="center">A local MCP server for Claude Code and Codex. Watch the two assistants catch a checkout bug and save the review in the project.</p>
+<p align="center">
+  <a href="https://vishalbg02.github.io/AppWeft/watch/"><img src="https://vishalbg02.github.io/AppWeft/watch/app-weft.jpg" width="560" alt="Play the 41-second demo of Claude Code and Codex working together through App Weft"></a>
+</p>
+<p align="center">
+  <a href="https://vishalbg02.github.io/AppWeft/watch/"><strong>Watch the demo</strong></a> ·
+  <a href="https://github.com/vishalbg02/AppWeft#quick-start">Install on macOS or Windows</a> ·
+  <a href="https://github.com/vishalbg02/AppWeft">Source code</a>
+</p>
+
+<br/>
+
 <img src="./assets/t-stack.svg" width="100%" alt="Tech Stack" />
 
 <p align="center">
