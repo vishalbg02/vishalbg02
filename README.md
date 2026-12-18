@@ -21,13 +21,13 @@
 <br/>
 
 <h2 align="center">Featured project · App Weft</h2>
-<p align="center">I built a local MCP server that lets Claude Code and Codex share a review. Pick a model and reasoning effort for each turn, then save the results in your project.</p>
+<p align="center">A $50 cart rings up at $55. I built a local MCP server so Claude Code can check the offer, Codex can trace the bug and Claude can verify the proposed fix.</p>
 <p align="center">
-  <a href="https://vishalbg02.github.io/AppWeft/models/"><img src="https://vishalbg02.github.io/AppWeft/models/model-effort.jpg" width="560" alt="Play the 21-second demo of a Codex to Claude Code round trip"></a>
+  <a href="https://vishalbg02.github.io/AppWeft/#movie"><img src="https://vishalbg02.github.io/AppWeft/launch/film.jpg" width="640" alt="Play the Paper Club launch with App Weft, Claude Code and Codex"></a>
 </p>
 <p align="center">
-  <a href="https://vishalbg02.github.io/AppWeft/models/"><strong>Watch in 21 seconds</strong></a> ·
-  <a href="https://vishalbg02.github.io/AppWeft/watch/#terminal">Try the $50 checkout bug</a> ·
+  <a href="https://vishalbg02.github.io/AppWeft/#shop"><strong>Try the checkout bug</strong></a> ·
+  <a href="https://vishalbg02.github.io/AppWeft/#models">Choose model and effort</a> ·
   <a href="https://github.com/vishalbg02/AppWeft#quick-start">Install on macOS or Windows</a> ·
   <a href="https://github.com/vishalbg02/AppWeft">Source code</a>
 </p>
