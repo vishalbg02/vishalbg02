@@ -21,12 +21,13 @@
 <br/>
 
 <h2 align="center">Featured project · App Weft</h2>
-<p align="center">A local MCP server for Claude Code and Codex. Watch the two assistants catch a checkout bug and save the review in the project.</p>
+<p align="center">I built a local MCP server that lets Claude Code and Codex share a review. Pick a model and reasoning effort for each turn, then save the results in your project.</p>
 <p align="center">
-  <a href="https://vishalbg02.github.io/AppWeft/watch/"><img src="https://vishalbg02.github.io/AppWeft/watch/app-weft.jpg" width="560" alt="Play the 41-second demo of Claude Code and Codex working together through App Weft"></a>
+  <a href="https://vishalbg02.github.io/AppWeft/models/"><img src="https://vishalbg02.github.io/AppWeft/models/model-effort.jpg" width="560" alt="Play the 21-second demo of a Codex to Claude Code round trip"></a>
 </p>
 <p align="center">
-  <a href="https://vishalbg02.github.io/AppWeft/watch/"><strong>Watch the demo</strong></a> ·
+  <a href="https://vishalbg02.github.io/AppWeft/models/"><strong>Watch in 21 seconds</strong></a> ·
+  <a href="https://vishalbg02.github.io/AppWeft/watch/#terminal">Try the $50 checkout bug</a> ·
   <a href="https://github.com/vishalbg02/AppWeft#quick-start">Install on macOS or Windows</a> ·
   <a href="https://github.com/vishalbg02/AppWeft">Source code</a>
 </p>
