@@ -29,7 +29,7 @@
   <a href="https://vishalbg02.github.io/AppWeft/#shop"><strong>Try the checkout bug</strong></a> ·
   <a href="https://vishalbg02.github.io/AppWeft/#models">Choose model and effort</a> ·
   <a href="https://github.com/vishalbg02/AppWeft#quick-start">Install on macOS or Windows</a> ·
-  <a href="https://www.npmjs.com/package/appweft/v/0.4.1">npm</a> · <a href="https://pypi.org/project/appweft/0.4.1/">PyPI</a> ·
+  <a href="https://www.npmjs.com/package/appweft/v/0.4.1">npm</a> · <a href="https://pypi.org/project/appweft/">PyPI</a> ·
   <a href="https://github.com/vishalbg02/AppWeft">Source code</a>
 </p>
 
